@@ -23,7 +23,7 @@ click==8.1.7
     #   mulltours (setup.py)
 clinepunk==0.1.14
     # via mulltours (setup.py)
-coloredlogs==15.0.1
+coloredlogs==15.0.2
     # via executor
 cookiecutter==2.6.0
     # via mulltours (setup.py)
